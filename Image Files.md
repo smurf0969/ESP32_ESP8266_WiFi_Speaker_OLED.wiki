@@ -6,6 +6,6 @@ After various attempts I decided to make my own offline tool for windows which c
 ### Default images supplied
 Startup Logo | Playing | Error  
 ---|---|---  
-!["Logo"](images\logo.png) | !["Playing"](images\play.png) | !["Error"](images\shitBW.png)  
+!["Logo"](images/logo.png) | !["Playing"](images/play.png) | !["Error"](images/shitBW.png)  
 `logo.h` | `play.h` | `error.h`  
 
